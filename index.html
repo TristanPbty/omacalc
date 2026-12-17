@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omacalc</title>
+  <meta name="description" content="Omacalc — calculatrice dans le style Tokyo Night / Omarchy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wallpaper" aria-hidden="true">
+    <img src="assets/bg.webp" alt="" class="wallpaper-img">
+    <div class="wallpaper-overlay"></div>
+  </div>
+  <header class="topbar">
+    <div class="topbar-left">
+      <img src="assets/omarchy.png" alt="Omarchy" class="logo-mark">
+      <span class="site-name" data-i18n="site.name">omacalc</span>
+    </div>
+    <nav class="page-manager" aria-label="Pages">
+      <button class="ws active" data-page="home" data-index="1">1</button>
+      <button class="ws" data-page="desktop" data-index="2" title="Sommaire" data-i18n-title="page.desktop">2</button>
+    </nav>
+    <div class="topbar-right">
+      <div class="theme-picker">
+        <label class="theme-picker-label" for="theme-select" data-i18n="theme.label">thème</label>
+        <select id="theme-select" class="theme-select" aria-label="Choisir un thème Omarchy"><option value="tokyo-night">tokyo night</option></select>
+      </div>
+    </div>
+  </header>
+  <main class="desktop">
+    <section class="window" id="window" aria-live="polite">
+      <div class="window-bar">
+        <div class="window-bar-left">
+          <span class="window-dot"></span>
+          <span class="window-title" id="window-title"><span id="window-title-text" data-i18n="page.home">calculatrice</span></span>
+        </div>
+        <div class="window-bar-right"><span class="window-meta" id="window-meta">1 / 2</span></div>
+      </div>
+      <div class="window-body">
+        <article class="page active" id="page-home">
+          <div class="calc">
+            <div class="calc-display">
+              <div class="calc-expr" id="calc-expr">&nbsp;</div>
+              <div class="calc-value" id="calc-value">0</div>
+            </div>
+            <div class="calc-grid">
+              <button class="calc-btn calc-fn" data-action="clear">C</button>
+              <button class="calc-btn calc-fn" data-action="del">⌫</button>
+              <button class="calc-btn calc-fn" data-action="percent">%</button>
+              <button class="calc-btn calc-op" data-action="op" data-value="/">÷</button>
+
+              <button class="calc-btn" data-action="digit" data-value="7">7</button>
+              <button class="calc-btn" data-action="digit" data-value="8">8</button>
+              <button class="calc-btn" data-action="digit" data-value="9">9</button>
+              <button class="calc-btn calc-op" data-action="op" data-value="*">×</button>
+
+              <button class="calc-btn" data-action="digit" data-value="4">4</button>
+              <button class="calc-btn" data-action="digit" data-value="5">5</button>
+              <button class="calc-btn" data-action="digit" data-value="6">6</button>
+              <button class="calc-btn calc-op" data-action="op" data-value="-">−</button>
+
+              <button class="calc-btn" data-action="digit" data-value="1">1</button>
+              <button class="calc-btn" data-action="digit" data-value="2">2</button>
+              <button class="calc-btn" data-action="digit" data-value="3">3</button>
+              <button class="calc-btn calc-op" data-action="op" data-value="+">+</button>
+
+              <button class="calc-btn calc-zero" data-action="digit" data-value="0">0</button>
+              <button class="calc-btn" data-action="dot">.</button>
+              <button class="calc-btn calc-eq" data-action="equals">=</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="overview" id="overview" aria-label="Vue d'ensemble des pages" hidden>
+      <button class="overview-card" data-goto="home">
+        <div class="overview-window">
+          <div class="overview-bar"><span class="overview-dot"></span><span class="overview-title" data-i18n="page.home">calculatrice</span></div>
+          <div class="overview-body">
+            <p class="overview-heading" data-i18n-html="home.ov.title">Oma<span class="accent">calc</span>.</p>
+            <p class="overview-text" data-i18n="home.ov.text">Une calculatrice simple dans le style Omarchy.</p>
+          </div>
+        </div>
+      </button>
+
+      <div class="sites-dock">
+        <p class="sites-dock-label" data-i18n="dock.label">sites</p>
+        <div class="sites-grid">
+      <a class="site-card" href="../omaclock/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omaclock</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omaclock</p>
+          <p class="site-card-desc">Horloge / chrono / minuteur</p>
+        </div>
+      </a>
+      <a class="site-card" href="../omatype/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omatype</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omatype</p>
+          <p class="site-card-desc">Texte en ASCII art</p>
+        </div>
+      </a>
+      <a class="site-card current" href="../omacalc/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omacalc</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omacalc</p>
+          <p class="site-card-desc">Calculatrice</p>
+        </div>
+      </a>
+      <a class="site-card" href="../omanote/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omanote</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omanote</p>
+          <p class="site-card-desc">Notes</p>
+        </div>
+      </a>
+      <a class="site-card" href="../omatodo/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omatodo</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omatodo</p>
+          <p class="site-card-desc">Todo list</p>
+        </div>
+      </a>
+      <a class="site-card" href="../omapass/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omapass</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omapass</p>
+          <p class="site-card-desc">Générateur de mots de passe</p>
+        </div>
+      </a>
+      <a class="site-card" href="../omacount/index.html">
+        <div class="site-card-bar">
+          <span class="overview-dot"></span>
+          <span class="overview-title">Omacount</span>
+        </div>
+        <div class="site-card-body">
+          <p class="site-card-name">Omacount</p>
+          <p class="site-card-desc">Compteur</p>
+        </div>
+      </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="assets/themes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
