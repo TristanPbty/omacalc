@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://github.com/TristanPbty/omacalc"><img src="https://img.shields.io/badge/Omarchy-Omacalc-7aa2f7?style=for-the-badge&labelColor=1a1b26" alt="Omacalc"></a>
+  <a href="https://sites.arthurp.fr/omacalc/"><img src="https://img.shields.io/badge/Site-en_ligne-449dab?style=for-the-badge&labelColor=1a1b26" alt="Site en ligne"></a>
   <a href="#-lancer-en-local"><img src="https://img.shields.io/badge/Lancer-en_local-9ece6a?style=for-the-badge&labelColor=1a1b26" alt="Lancer en local"></a>
   <a href="#-th%C3%A8mes"><img src="https://img.shields.io/badge/Voir-les_th%C3%A8mes-e0af68?style=for-the-badge&labelColor=1a1b26" alt="Thèmes"></a>
   <a href="#-fonctionnalit%C3%A9s"><img src="https://img.shields.io/badge/Fonctionnalit%C3%A9s-ad8ee6?style=for-the-badge&labelColor=1a1b26" alt="Fonctionnalités"></a>
